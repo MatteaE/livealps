@@ -1,4 +1,4 @@
-Started at 2026-11-30 14:16:26 +0100
+Started at 2026-11-30 17:30:22 +0100
 Reading locations file...
 Processing Sentinel-2...
 9 tiles to examine...
@@ -16,58 +16,58 @@ Processing Landsat 8/9...
 Looking for Landsat scenes covering adamello... 13 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering aigrouges... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering aigtour... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering albristhore... 26 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering aletsch... 25 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering albristhore... 27 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering aletsch... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering allalin... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering altabrembana... 13 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering altels... 25 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering altels... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering arolla... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering bernina... 25 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering bernina... 26 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering bishorn... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering bruennlital... 25 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering bruennlital... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering cengalo... 13 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering cevedale... 25 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering cevedale... 26 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering cinquelaghi... 13 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering disgrazia... 13 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering fiescher... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering fiescher... 27 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering fiz... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering forni... 25 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering forni... 26 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering grandcombin... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering grandesjorasses... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering grandmuveran... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering granparadiso... 24 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering grandesassiere... 24 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering granparadiso... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering grandesassiere... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering gredetschtal... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering gries... 25 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering gries... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering grigne... 13 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering gsb... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering jungfrau... 26 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering kanderfirn... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering jungfrau... 27 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering kanderfirn... 27 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering lagginhorn... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering lauterbrunnen... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering lauterbrunnen... 27 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering legnone... 13 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering loetschental... 25 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering loetschental... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering matterhorn... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering montblanc... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering monterosa... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering monviso... 11 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering murtel... 25 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering pelmo... 23 scene(s) found, including uninteresting ones... 1 excluding them.
-Looking for Landsat scenes covering plainemorte... 25 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering reeti... 26 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering rhone... 26 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering rocciamelone... 24 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering rutor... 24 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering monviso... 13 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering murtel... 26 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering pelmo... 24 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering plainemorte... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering reeti... 27 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering rhone... 27 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering rocciamelone... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering rutor... 26 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering saasfee... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering salanfe... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering schilthorn... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering schilthorn... 27 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering simplon... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering trecime... 24 scene(s) found, including uninteresting ones... 1 excluding them.
+Looking for Landsat scenes covering trecime... 25 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering tresignori... 13 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering tsanfleuron... 13 scene(s) found, including uninteresting ones... 0 excluding them.
-Looking for Landsat scenes covering unteraar... 26 scene(s) found, including uninteresting ones... 0 excluding them.
+Looking for Landsat scenes covering unteraar... 27 scene(s) found, including uninteresting ones... 0 excluding them.
 Looking for Landsat scenes covering valbondione... 13 scene(s) found, including uninteresting ones... 1 excluding them.
 Looking for Landsat scenes covering wildhorn... 13 scene(s) found, including uninteresting ones... 0 excluding them.
 No new Landsat scenes to process.
 Writing Landsat 8/9 tile info file...
-Finished at 2026-11-30 14:17:43 +0100
+Finished at 2026-11-30 17:31:43 +0100
